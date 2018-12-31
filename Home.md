@@ -6,9 +6,9 @@
 
 # 開発環境
  ## wiki
-https://gitlab.com/u29-startup-group/u29-start-up/wikis
+https://github.com/albinoferret/u29-start-up/wiki
  ## ソース構成管理
-https://gitlab.com/u29-startup-group/
+https://github.com/albinoferret/u29-start-up/
  ## タスク管理
 https://www.pivotaltracker.com/n/projects/2234646
  ## ドキュメント、ファイル共有
